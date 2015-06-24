@@ -22,7 +22,7 @@ Use prefixes to define a scale or ratio
 
 Prefix Type                      |scale-xs-,<br> ratio-xs-|scale-sm-,<br> ratio-sm-|scale-md-,<br> ratio-md- |scale-lg-,<br> ratio-lg-
 ---------------------------------|---------|---------|----------|------------------------
-Screen sizes or devices that are | < 768px | > 768px | > 992px  | > 1200px
+Screen sizes | < 768px | > 768px | > 992px  | > 1200px
                                  | Phones  | Tablets | Desktops | Large devices Desktops 
 
 
