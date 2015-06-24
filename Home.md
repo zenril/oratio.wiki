@@ -33,6 +33,7 @@ This will Scale the height of the element on small devices/screens to be 10% of 
    
 Use a ratio suffix (16-9 aka 16:9) and the prefix `ratio-*-` to define the elements size by ratio.
 This will keep the elements width and height to a ratio of 16:9
+    
     ratio-xs-16-9
 
 
